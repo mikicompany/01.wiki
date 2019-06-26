@@ -1,6 +1,6 @@
 Chamber of secrets in Unreal!
 
-![](https://imgur.com/JDZSB7I)
+![](https://i.imgur.com/JDZSB7I.png)
 
 ![](https://media.discordapp.net/attachments/560377558496182284/585169487997829170/SnakeProxy.png)
 
